@@ -1,54 +1,44 @@
-# 🚀 Beecrowd Solutions
+# Soluções Beecrowd
 
-<p align="center">
-  <img src="https://img.shields.io/github/languages/top/Felipe-de-Carvalho-Andrade/Beecrowd?style=for-the-badge&color=007acc" alt="Top Language">
-  <img src="https://img.shields.io/github/languages/count/Felipe-de-Carvalho-Andrade/Beecrowd?style=for-the-badge&color=orange" alt="Languages Count">
-  <img src="https://img.shields.io/github/last-commit/Felipe-de-Carvalho-Andrade/Beecrowd?style=for-the-badge" alt="Last Commit">
-</p>
+Soluções de desafios do [Beecrowd](https://www.beecrowd.com.br/) (ex-URI Online Judge), guardadas aqui conforme vou resolvendo em vez de ficarem espalhadas em pastas soltas. Cada arquivo resolve um problema do judge de forma independente — não é um projeto único, é um arquivo de prática.
 
-Bem-vindo ao repositório de soluções para os desafios da plataforma [beecrowd](https://www.beecrowd.com.br/). Este projeto documenta minha jornada de aprendizado em algoritmos e lógica de programação.
+Os arquivos são nomeados pelo número do problema no próprio Beecrowd (ex.: `c/1048.c` resolve o [problema 1048](https://www.beecrowd.com.br/judge/pt/problems/view/1048)), então a pasta de cada linguagem já funciona como índice — não há tabela ou contagem de exercícios aqui, porque isso teria que ser atualizado a cada problema novo resolvido.
 
 ---
 
-## 🛠️ Tecnologias e Linguagens
+## Stack
 
-Os desafios são resolvidos focando em eficiência e boas práticas. Os códigos em **C** foram desenvolvidos especialmente para a disciplina de *Algoritmos e Lógica de Programação* no **CEFET-MG**.
+C, C#, Python e Java — nem todas as soluções têm a mesma origem. Parte das soluções em C acompanha a disciplina de Algoritmos e Lógica de Programação do CEFET-MG; C#, Python e Java vieram de estudo por conta própria da sintaxe e das bibliotecas padrão de cada linguagem.
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cs,python,java" />
-  </a>
-</p>
+## Estrutura
 
----
+```
+c/<numero>.c
+csharp/<numero>.cs
+python/<numero>.py
+java/Problem<numero>.java
+```
 
-## 📌 Sobre o Repositório
+Java foge do padrão `<numero>.ext` porque a linguagem não permite nome de classe começando com dígito — por isso o prefixo `Problem` no nome do arquivo e da classe.
 
-O objetivo central deste repositório é servir como um arquivo de estudos e não apenas "resolver o problemas". 
+## Como rodar
 
-> [!NOTA]  
-> O foco principal é o desenvolvimento do raciocínio lógico e a transição suave entre diferentes sintaxes de linguagens.
+```bash
+# C
+gcc c/1048.c -o sol && ./sol
 
----
+# C#
+dotnet script csharp/1001.cs      # ou: mcs csharp/1001.cs && mono 1001.exe
 
-## 📂 Organização
+# Python
+python3 python/1000.py
 
-Para facilitar a navegação, as soluções estão organizadas por linguagem ou categoria do Beecrowd:
+# Java
+javac java/Problem1164.java -d /tmp && java -cp /tmp Problem1164
+```
 
-| Pasta | Descrição |
-| :--- | :--- |
-| `/C` | Foco em fundamentos e performance (**CEFET-MG**). |
-| `/Csharp` | Familiarização e Prática Acadêmica (**PUC Minas**) |
-| `/Python` | Familiarização com a sintaxe e as bibliotecas padrão da linguagem |
-| `/Java` | Familiarização com a sintaxe e as bibliotecas padrão da linguagem |
+A maioria dos problemas lê a entrada via `stdin` — redirecione um arquivo de entrada ou digite os valores manualmente, conforme o enunciado do problema no judge.
 
----
+## Autoria
 
-## 🎓 Institucional
-
-Este repositório contém parte da minha produção acadêmica no **Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG)**, refletindo o progresso técnico ao longo do meu curso técnico.
-
----
-<p align="center">
-Desenvolvido por Felipe de Carvalho Andrade
-</p>
+Felipe de Carvalho Andrade.
